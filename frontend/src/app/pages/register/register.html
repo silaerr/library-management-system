@@ -1,0 +1,16 @@
+<div class="auth-container">
+  <div class="auth-card">
+    <h2>Kayıt Ol</h2>
+
+    <input type="text" placeholder="Ad Soyad" [(ngModel)]="fullName" />
+    <input type="email" placeholder="Email" [(ngModel)]="email" />
+    <input type="password" placeholder="Şifre" [(ngModel)]="password" />
+
+    <button type="button" (click)="register()">Kayıt Ol</button>
+
+    <p>
+      Zaten hesabın var mı?
+      <a routerLink="/login">Giriş Yap</a>
+    </p>
+  </div>
+</div>

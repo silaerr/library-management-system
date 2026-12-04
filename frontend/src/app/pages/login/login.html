@@ -1,0 +1,24 @@
+<div class="auth-container">
+  <div class="auth-card">
+    <h2>Giriş Yap</h2>
+
+    <input
+      type="email"
+      placeholder="Email"
+      [(ngModel)]="email" />
+
+    <input
+      type="password"
+      placeholder="Şifre"
+      [(ngModel)]="password" />
+
+    <button type="button" (click)="login()">
+      Giriş Yap
+    </button>
+
+    <p>
+      Hesabın yok mu?
+      <a routerLink="/register">Kayıt Ol</a>
+    </p>
+  </div>
+</div>

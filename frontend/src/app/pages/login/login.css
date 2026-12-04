@@ -1,0 +1,67 @@
+.auth-container {
+     min-height: calc(100vh - 73px);
+/*100vh = ekranın tamamı kadar yükseklik. Login kutusunun sayfanın ortalanabilmesi için kullanılıyor.*/
+  display: flex; /*Elemanları hizalamayı kolaylaştırır. Login kartını ortaya koymamızı sağlar.*/
+  justify-content: center; /*Yatayda ortalar.*/
+  align-items: center; /*Dikeyde ortalar.*/
+  padding-top: 40px;
+  background: #f4f6f9;/*Sayfanın arka plan rengini belirler. Açık gri ton.*/
+}
+
+.auth-card { /*Login kutusunun genişliği.*/
+  width: 450px;
+  background: rgb(255, 255, 255);
+  padding: 30px; /*İç boşluk bırakır.*/
+  border-radius: 12px; /*Köşeleri yuvarlar.*/
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);/*Kutunun altına hafif gölge verir. Modern görünmesini sağlar.*/
+  margin: 0 auto;
+
+}
+
+h2 {
+  text-align: center;
+  color: #092562;
+  margin-bottom: 25px;
+
+}
+
+input { /*Input kutusu kartın tamamını kaplar.*/
+  width: 100%;
+  padding: 12px; /*Inputun etrafındaki ince çizgi.*/
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-sizing: border-box;
+
+}
+
+button { /*Buton kartın tamamını kaplar.*/
+  width: 100%;
+  padding: 12px;
+  background: #092562;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;/*Fare butonun üstüne gelince el işareti çıkar.*/
+  margin-top: 10px;
+
+}
+
+button:hover {
+  background: #092562;
+}
+
+p {
+  text-align: center;
+  margin-top: 20px;
+}
+
+a {
+  color: #092562;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}

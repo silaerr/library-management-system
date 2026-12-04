@@ -1,0 +1,35 @@
+<div class="page-container">
+  <h1>Kitap Listesi</h1>
+
+  <div class="card">
+    <input type="text" placeholder="Kitap ara..." [(ngModel)]="searchText" />
+
+    <input type="text" placeholder="Kitap adı" [(ngModel)]="newBook.name" />
+    <input type="text" placeholder="Yazar" [(ngModel)]="newBook.author" />
+    <input type="number" placeholder="Stok" [(ngModel)]="newBook.stock" />
+
+    <button class="add-btn" type="button" (click)="addBook()">Kitap Ekle</button>
+    <table>
+      <thead>
+        <tr>
+          <th>Kitap Adı</th>
+          <th>Yazar</th>
+          <th>Stok</th>
+          <th>İşlem</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let book of filteredBooks">
+          <td>{{ book.name }}</td>
+          <td>{{ book.author }}</td>
+          <td>{{ book.stock }}</td>
+          <td>
+            <button (click)="borrowBook(book.id)">Ödünç Al</button>
+            <button class="delete-btn" (click)="deleteBook(book.id)">Sil</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

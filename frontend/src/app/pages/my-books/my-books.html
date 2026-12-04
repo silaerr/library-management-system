@@ -1,0 +1,26 @@
+<div class="page-container">
+    <h1>Benim Kitaplarım</h1>
+
+    <div class= "card">
+        <table>
+            <thead>
+                <tr>
+                    <th>Kitap Adı</th>
+                    <th>Yazar</th>
+                    <th>Alınma Tarihi</th>
+                    <th>İşlem</th>
+                </tr>
+            </thead>
+
+          <tbody>
+  <tr *ngFor="let item of myBooks">
+    <td>{{ item.book?.name }}</td>
+    <td>{{ item.book?.author }}</td>
+    <td>{{ item.borrowDate | date:'dd.MM.yyyy' }}</td>
+    <td>
+     <button type="button" (click)="returnBook(item.bookId)">İade Et</button>    </td>
+  </tr>
+</tbody>
+        </table>
+    </div>
+</div>
