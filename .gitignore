@@ -1,0 +1,37 @@
+
+# Angular & Node.js
+node_modules/
+.angular/
+dist/
+
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Secrets
+.env
+.env.*
+secrets.json
+appsettings.Local.json
+appsettings.Production.json
+
+# Private keys and certificates
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Database files
+*.mdf
+*.ldf
+*.bak
+
+# Editor settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
